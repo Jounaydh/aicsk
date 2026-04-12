@@ -1,0 +1,189 @@
+msgid "meta.title"
+msgstr "موقع مدارس الثقافة العربية الإسلامية"
+
+msgid "meta.description"
+msgstr "موقع مدارس الثقافة العربية الإسلامية."
+
+msgid "header.language_label"
+msgstr "اللغة"
+
+msgid "header.home_aria"
+msgstr "الرئيسية"
+
+msgid "header.logo_alt"
+msgstr "شعار المدارس"
+
+msgid "header.lang.en"
+msgstr "الإنجليزية"
+
+msgid "header.lang.ar"
+msgstr "العربية"
+
+msgid "home.hero_background_alt"
+msgstr "خلفية مجمعة"
+
+msgid "home.hero_center_alt"
+msgstr "مركز المدارس"
+
+msgid "home.summary_title"
+msgstr "ملخص جميع الأقسام"
+
+msgid "home.summary_intro"
+msgstr "كل خيار في المسار موجود هنا مع وصف مختصر ورابط مباشر."
+
+msgid "home.summary_more"
+msgstr "في هذا القسم ستجد معلومات تفصيلية تساعدك على فهم المحتوى بشكل أعمق واتخاذ الخطوة التالية بثقة. حرصنا على تنظيم المعلومات بطريقة واضحة وسهلة القراءة، بحيث تصل بسرعة إلى ما تحتاجه سواء كنت تبحث عن تفاصيل أساسية أو شرح موسع مرتبط بـ {{title}}."
+
+msgid "home.read_more"
+msgstr "اقرأ المزيد عن {{title}}"
+
+msgid "option.registration.title"
+msgstr "طلبات التسجيل"
+
+msgid "option.registration.description"
+msgstr "كل ما يخص تقديم طلب التسجيل، المواعيد، والمتطلبات الأساسية للقبول في المدارس."
+
+msgid "option.academic.title"
+msgstr "التميز الأكاديمي والشرعي"
+
+msgid "option.academic.description"
+msgstr "تعرف على برامج التميز الأكاديمي والشرعي وخطط التطوير والتحصيل للطلاب."
+
+msgid "option.facilities.title"
+msgstr "المرافق والأنشطة"
+
+msgid "option.facilities.description"
+msgstr "استعرض المرافق التعليمية والرياضية والأنشطة اللاصفية المتاحة للطلاب."
+
+msgid "option.branches.title"
+msgstr "الفروع"
+
+msgid "option.branches.description"
+msgstr "معلومات فروع المدارس ومواقعها والخدمات المتوفرة في كل فرع."
+
+msgid "option.about.title"
+msgstr "عن المدارس"
+
+msgid "option.about.description"
+msgstr "نبذة عن المدارس ورؤيتنا ورسالتنا والقيم التي نبني عليها بيئة التعلم."
+
+msgid "option.contact.title"
+msgstr "تواصل معنا"
+
+msgid "option.contact.description"
+msgstr "تواصل مع فريق المدارس للاستفسارات والدعم عبر قنوات الاتصال الرسمية."
+
+msgid "slug.about.page_title"
+msgstr "عن المدارس"
+
+msgid "slug.about.section1.title"
+msgstr "نبذة عن المدارس"
+
+msgid "slug.about.section1.description"
+msgstr "تأسست مدرسة الثقافة العربية الاسلامية فرع الجبيهة في عام 2002 م، وفي السنة 2009م تم افتتاح مدرسة الثقافة العربية الاسلامية فرع شفا بدران، فأصبحت فرع الجبيهة للإناث وفرع شفا بدران للذكور. تتألف المدرسة من اثنى عشر صف يدرس الفرعين العلمي والأدبي في كلا المدرستين، بالإضافة الى مرحلة الروضة. وتضم مباني المدرستين مرافق إدارية وتعليمية وغرف صفية مجهزة بألواح ذكية، وغرف للمعلمين ومختبرات حاسوب حديثة ومختبرات علمية ومراسم فنية ومشاغل للتربية المهنية، وملاعب رياضية مميزة، وصالات مغلقة، ومكتبة كبيرة، ومسابح."
+
+msgid "slug.about.section2.title"
+msgstr "الصورة المستقبلية"
+
+msgid "slug.about.section2.description"
+msgstr "تنشئة جيل قادر على مواجهة تحديات الحياة متسلح بالعلم والمعرفة يمتلك المهارات والمعارف والقيم الايجابية نحو مجتمعه للوصول إلى مدرسة ذات جودة شاملة وبيئة عمل تعاونية بين جميع المؤثرين والمتأثرين."
+
+msgid "slug.about.section3.title"
+msgstr "رؤية المدرسة"
+
+msgid "slug.about.section3.description"
+msgstr "تنشئة جيل واع متميز يواكب التقدم العلمي ويتوافق مع القيم الدينية والأخلاقية ويمتلك المهارات الأساسية للتفكير والإلهام والتفاعل البناء القادر على حل المشكلات ومواكبة مستجدات الحياة في ظل بيئة تربوية محفزة ومشاركة مجتمعية ايجابية."
+
+msgid "slug.about.section4.title"
+msgstr "رسالة المدرسة"
+
+msgid "slug.about.section4.description"
+msgstr "تهدف المدرسة إلى تخريج جيل ينفع نفسه وأهله ووطنه معتزا بدينه يحمل راية الخير ويدافع عنها من خلال تعزيز القيم والأخلاق الدينية وتوظيف تقنيات متطورة وأساليب حديثة لصقل المواهب وتنمية التفكير الحر والتعلم الذاتي والنشط لدعم المهارات التكنولوجية والوصول إلى المستوى الأعلى في العملية التعليمية، وتخريج طلبة قادرين على دخول سوق العمل بثقة، معتمدين على كادر مؤهل ومسؤول ومشاركة مجتمعية فاعلة."
+
+msgid "slug.branches.hero_title"
+msgstr "الجبيهة وشفا بدران وإربد"
+
+msgid "slug.branches.hero_alt"
+msgstr "فروع المدارس"
+
+msgid "slug.branches.heading"
+msgstr "مدارسنا أقرب لك في كل مرحلة"
+
+msgid "slug.branches.p1"
+msgstr "في فروعنا في الجبيهة وشفا بدران وإربد، نمنح أبناءكم تجربة تعليمية متكاملة تجمع بين الجودة الأكاديمية، والانضباط القيمي، والأنشطة التي تبني الشخصية. كل فرع مصمم ليقدم بيئة آمنة ومحفزة، مع كادر تربوي متخصص، ومرافق حديثة، وخطط تطوير مستمرة تراعي الفروق الفردية وتدعم التميز."
+
+msgid "slug.branches.p2"
+msgstr "عندما تختار أحد فروعنا، فأنت تختار مؤسسة تعليمية تتعامل مع رحلة الطالب على أنها مشروع نجاح طويل المدى: تأسيس قوي، متابعة دقيقة، تواصل فعّال مع الأسرة، وتمكين حقيقي للمهارات الأكاديمية والحياتية. وجودنا في هذه المناطق الثلاث يضمن وصولا أسهل للعائلات، ومعيارا موحدا للجودة في كل فرع."
+
+msgid "slug.branches.p3"
+msgstr "انضموا إلى مجتمعنا التعليمي اليوم، واكتشفوا لماذا أصبحت فروعنا في الجبيهة وشفا بدران وإربد خيارا مفضلا للأهالي الباحثين عن تعليم واثق، متوازن، وموجّه للمستقبل."
+
+msgid "slug.branches.cta"
+msgstr "ابدأ طلب التسجيل الآن"
+
+msgid "slug.registration.title"
+msgstr "تسجيل الطالب"
+
+msgid "slug.registration.subtitle"
+msgstr "يرجى تعبئة جميع الحقول المطلوبة كما في نموذج التسجيل."
+
+msgid "slug.registration.student_name"
+msgstr "اسم الطالب الرباعي (مطلوب)"
+
+msgid "slug.registration.nationality"
+msgstr "الجنسية (مطلوب)"
+
+msgid "slug.registration.gender"
+msgstr "الجنس (مطلوب)"
+
+msgid "slug.registration.gender.male"
+msgstr "ذكر"
+
+msgid "slug.registration.gender.female"
+msgstr "أنثى"
+
+msgid "slug.registration.birth_date"
+msgstr "تاريخ الميلاد (مطلوب) مثال: 09/27/2002"
+
+msgid "slug.registration.student_status"
+msgstr "حالة الطالب (مطلوب)"
+
+msgid "slug.registration.select_placeholder"
+msgstr "— الرجاء تحديد اختيار —"
+
+msgid "slug.registration.status.new"
+msgstr "طالب جديد"
+
+msgid "slug.registration.status.current"
+msgstr "طالب حالي"
+
+msgid "slug.registration.status.transfer"
+msgstr "تحويل من مدرسة أخرى"
+
+msgid "slug.registration.grade"
+msgstr "الصف (مطلوب)"
+
+msgid "slug.registration.transport"
+msgstr "هل ترغب بالإشتراك في المواصلات (مطلوب)"
+
+msgid "slug.registration.yes"
+msgstr "نعم"
+
+msgid "slug.registration.no"
+msgstr "لا"
+
+msgid "slug.registration.address"
+msgstr "عنوان السكن (مطلوب)"
+
+msgid "slug.registration.phone"
+msgstr "الهاتف (مطلوب)"
+
+msgid "slug.registration.email"
+msgstr "بريدك الإلكتروني"
+
+msgid "slug.fallback.section_label"
+msgstr "قسم من الموقع"
+
+msgid "slug.fallback.back_home"
+msgstr "العودة للرئيسية"
+

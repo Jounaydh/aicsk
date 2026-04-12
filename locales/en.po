@@ -1,0 +1,189 @@
+msgid "meta.title"
+msgstr "AICSK School Website"
+
+msgid "meta.description"
+msgstr "Arab Islamic Culture School website."
+
+msgid "header.language_label"
+msgstr "Language"
+
+msgid "header.home_aria"
+msgstr "Home"
+
+msgid "header.logo_alt"
+msgstr "School logo"
+
+msgid "header.lang.en"
+msgstr "English"
+
+msgid "header.lang.ar"
+msgstr "Arabic"
+
+msgid "home.hero_background_alt"
+msgstr "Background collage"
+
+msgid "home.hero_center_alt"
+msgstr "School center"
+
+msgid "home.summary_title"
+msgstr "Summary of All Sections"
+
+msgid "home.summary_intro"
+msgstr "Each section is listed here with a short description and direct link."
+
+msgid "home.summary_more"
+msgstr "In this section, you will find detailed information that helps you understand the content more deeply and take the next step with confidence. We organized the information in a clear, easy-to-read format so you can quickly reach what you need, whether you are looking for basics or an expanded explanation related to {{title}}."
+
+msgid "home.read_more"
+msgstr "Read more about {{title}}"
+
+msgid "option.registration.title"
+msgstr "Registration Requests"
+
+msgid "option.registration.description"
+msgstr "Everything about submitting registration requests, timelines, and core admission requirements."
+
+msgid "option.academic.title"
+msgstr "Academic and Sharia Excellence"
+
+msgid "option.academic.description"
+msgstr "Explore academic and Sharia excellence programs, development plans, and student achievement tracks."
+
+msgid "option.facilities.title"
+msgstr "Facilities and Activities"
+
+msgid "option.facilities.description"
+msgstr "Browse educational and sports facilities and available extracurricular activities."
+
+msgid "option.branches.title"
+msgstr "Branches"
+
+msgid "option.branches.description"
+msgstr "Information about school branches, locations, and services available at each branch."
+
+msgid "option.about.title"
+msgstr "About the Schools"
+
+msgid "option.about.description"
+msgstr "An overview of the schools, our vision, mission, and values shaping the learning environment."
+
+msgid "option.contact.title"
+msgstr "Contact Us"
+
+msgid "option.contact.description"
+msgstr "Contact the school team for inquiries and support through official communication channels."
+
+msgid "slug.about.page_title"
+msgstr "About the Schools"
+
+msgid "slug.about.section1.title"
+msgstr "About the Schools"
+
+msgid "slug.about.section1.description"
+msgstr "Arab Islamic Culture School, Jubaiha branch, was founded in 2002. In 2009, the Shafa Badran branch opened, with Jubaiha serving girls and Shafa Badran serving boys. The schools include twelve grades with both scientific and literary streams, in addition to kindergarten. The campuses provide administrative and educational facilities, classrooms equipped with smart boards, teachers' rooms, modern computer and science labs, art studios, vocational workshops, sports fields, indoor halls, a large library, and swimming pools."
+
+msgid "slug.about.section2.title"
+msgstr "Future Outlook"
+
+msgid "slug.about.section2.description"
+msgstr "Raising a generation capable of facing life challenges, equipped with knowledge, skills, and positive values toward society, aiming for comprehensive school quality and a collaborative work environment."
+
+msgid "slug.about.section3.title"
+msgstr "School Vision"
+
+msgid "slug.about.section3.description"
+msgstr "Building an aware and distinguished generation that keeps pace with scientific progress, aligns with religious and ethical values, and develops core thinking, inspiration, and constructive interaction skills in a motivating educational environment."
+
+msgid "slug.about.section4.title"
+msgstr "School Mission"
+
+msgid "slug.about.section4.description"
+msgstr "The school aims to graduate a generation that benefits itself, family, and country; values religion and ethics; and develops talents through modern techniques and methods. We support independent and active learning, strengthen technological skills, and prepare students for higher educational outcomes and confident entry to the job market through qualified staff and effective community partnership."
+
+msgid "slug.branches.hero_title"
+msgstr "Jubaiha, Shafa Badran, and Irbid"
+
+msgid "slug.branches.hero_alt"
+msgstr "School branches"
+
+msgid "slug.branches.heading"
+msgstr "Our Schools Are Closer in Every Stage"
+
+msgid "slug.branches.p1"
+msgstr "In our branches in Jubaiha, Shafa Badran, and Irbid, we provide your children with an integrated educational experience combining academic quality, value-based discipline, and personality-building activities. Each branch is designed to offer a safe, motivating environment with specialized staff, modern facilities, and continuous development plans."
+
+msgid "slug.branches.p2"
+msgstr "When you choose one of our branches, you choose an educational institution that treats the student journey as a long-term success project: strong foundation, close follow-up, effective family communication, and real empowerment of academic and life skills."
+
+msgid "slug.branches.p3"
+msgstr "Join our educational community today and discover why our branches in Jubaiha, Shafa Badran, and Irbid have become a preferred choice for families seeking confident, balanced, future-oriented education."
+
+msgid "slug.branches.cta"
+msgstr "Start Registration Request"
+
+msgid "slug.registration.title"
+msgstr "Student Registration"
+
+msgid "slug.registration.subtitle"
+msgstr "Please fill all required fields in the registration form."
+
+msgid "slug.registration.student_name"
+msgstr "Student Full Name (Required)"
+
+msgid "slug.registration.nationality"
+msgstr "Nationality (Required)"
+
+msgid "slug.registration.gender"
+msgstr "Gender (Required)"
+
+msgid "slug.registration.gender.male"
+msgstr "Male"
+
+msgid "slug.registration.gender.female"
+msgstr "Female"
+
+msgid "slug.registration.birth_date"
+msgstr "Birth Date (Required) Example: 09/27/2002"
+
+msgid "slug.registration.student_status"
+msgstr "Student Status (Required)"
+
+msgid "slug.registration.select_placeholder"
+msgstr "— Please select an option —"
+
+msgid "slug.registration.status.new"
+msgstr "New Student"
+
+msgid "slug.registration.status.current"
+msgstr "Current Student"
+
+msgid "slug.registration.status.transfer"
+msgstr "Transfer from Another School"
+
+msgid "slug.registration.grade"
+msgstr "Grade (Required)"
+
+msgid "slug.registration.transport"
+msgstr "Would you like school transportation? (Required)"
+
+msgid "slug.registration.yes"
+msgstr "Yes"
+
+msgid "slug.registration.no"
+msgstr "No"
+
+msgid "slug.registration.address"
+msgstr "Home Address (Required)"
+
+msgid "slug.registration.phone"
+msgstr "Phone (Required)"
+
+msgid "slug.registration.email"
+msgstr "Email"
+
+msgid "slug.fallback.section_label"
+msgstr "Site Section"
+
+msgid "slug.fallback.back_home"
+msgstr "Back to Home"
+

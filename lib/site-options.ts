@@ -1,4 +1,4 @@
-import type { TimelineIconKey } from "@/components/radial-orbital-timeline";
+import type { TimelineIconKey } from "@/components/site-dock";
 
 export interface SiteOption {
   id: number;
@@ -8,54 +8,60 @@ export interface SiteOption {
   description: string;
 }
 
-export const SITE_OPTIONS: SiteOption[] = [
+interface SiteOptionSource {
+  id: number;
+  icon: TimelineIconKey;
+  href: string;
+  titleKey: string;
+  descriptionKey: string;
+}
+
+const SITE_OPTIONS: SiteOptionSource[] = [
   {
     id: 1,
-    title: "طلبات التسجيل",
+    titleKey: "option.registration.title",
     icon: "graduation-cap",
     href: "/registration-requests",
-    description:
-      "كل ما يخص تقديم طلب التسجيل، المواعيد، والمتطلبات الأساسية للقبول في المدارس.",
+    descriptionKey: "option.registration.description",
   },
   {
     id: 2,
-    title: "التميز الأكاديمي والشرعي",
+    titleKey: "option.academic.title",
     icon: "book-open",
     href: "/academic-and-sharia-excellence",
-    description: "تعرف على برامج التميز الأكاديمي والشرعي وخطط التطوير والتحصيل للطلاب.",
+    descriptionKey: "option.academic.description",
   },
   {
     id: 3,
-    title: "المرافق والأنشطة",
+    titleKey: "option.facilities.title",
     icon: "facilities",
     href: "/facilities-and-activities",
-    description:
-      "استعرض المرافق التعليمية والرياضية والأنشطة اللاصفية المتاحة للطلاب.",
+    descriptionKey: "option.facilities.description",
   },
   {
     id: 4,
-    title: "الفروع",
+    titleKey: "option.branches.title",
     icon: "branches",
     href: "/branches",
-    description: "معلومات فروع المدارس ومواقعها والخدمات المتوفرة في كل فرع.",
+    descriptionKey: "option.branches.description",
   },
   {
     id: 5,
-    title: "عن المدارس",
+    titleKey: "option.about.title",
     icon: "about-schools",
     href: "/about-schools",
-    description: "نبذة عن المدارس ورؤيتنا ورسالتنا والقيم التي نبني عليها بيئة التعلم.",
+    descriptionKey: "option.about.description",
   },
   {
     id: 6,
-    title: "تواصل معنا",
+    titleKey: "option.contact.title",
     icon: "contact",
     href: "/contact-us",
-    description: "تواصل مع فريق المدارس للاستفسارات والدعم عبر قنوات الاتصال الرسمية.",
+    descriptionKey: "option.contact.description",
   },
 ];
 
-const SITE_OPTION_ORDER = [
+export const SITE_OPTION_ORDER = [
   "/about-schools",
   "/academic-and-sharia-excellence",
   "/facilities-and-activities",
@@ -64,10 +70,21 @@ const SITE_OPTION_ORDER = [
   "/contact-us",
 ] as const;
 
-export const ORDERED_SITE_OPTIONS: SiteOption[] = SITE_OPTION_ORDER.map((href) => {
-  const option = SITE_OPTIONS.find((item) => item.href === href);
-  if (!option) {
-    throw new Error(`Missing site option for href: ${href}`);
-  }
-  return option;
-});
+export type Translate = (key: string, vars?: Record<string, string | number>) => string;
+
+export function getOrderedSiteOptions(t: Translate): SiteOption[] {
+  return SITE_OPTION_ORDER.map((href) => {
+    const option = SITE_OPTIONS.find((item) => item.href === href);
+    if (!option) {
+      throw new Error(`Missing site option for href: ${href}`);
+    }
+    return {
+      id: option.id,
+      icon: option.icon,
+      href: option.href,
+      title: t(option.titleKey),
+      description: t(option.descriptionKey),
+    };
+  });
+}
+
