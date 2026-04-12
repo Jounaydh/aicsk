@@ -24,3 +24,7 @@ body {
   color: var(--foreground);
   font-family: var(--font-cairo), "Segoe UI", sans-serif;
 }
+
+html {
+  scrollbar-gutter: stable;
+}

@@ -52,7 +52,7 @@ export default async function OptionPage({
   return (
     <div className="min-h-screen" dir={locale === "ar" ? "rtl" : "ltr"}>
       <main
-        className="flex min-h-screen flex-col items-center justify-center p-6 pt-32"
+        className="flex min-h-screen flex-col items-center justify-center p-6 pt-24 sm:pt-28"
         style={{
           background:
             "radial-gradient(circle at 50% 18%, var(--brand-100) 0%, #ffffff 58%)",

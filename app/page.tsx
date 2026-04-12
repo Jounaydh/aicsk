@@ -10,7 +10,7 @@ export default async function Home() {
   return (
     <div className="min-h-screen" dir={locale === "ar" ? "rtl" : "ltr"}>
       <main
-        className="pt-28"
+        className="pt-24 sm:pt-28"
         style={{
           background:
             "radial-gradient(circle at 50% 18%, var(--brand-100) 0%, #ffffff 58%)",
